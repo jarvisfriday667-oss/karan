@@ -1,0 +1,6 @@
+{
+  "name": "Year End Countdown",
+  "description": "An interactive widget visualizing year progress with real-time counters, monthly grids, and custom seasonal milestones.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
